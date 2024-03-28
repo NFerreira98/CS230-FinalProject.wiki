@@ -28,6 +28,8 @@ One OKR for our product is that we want to have an accuracy rate of 85% for our 
 ### b. Achieve a 90% success rate in user form improvement in 1 month
 Another OKR for our product is having a 90% success rate in user form being improved over the course of a month. This is an important milestone for our product as the entire premise is to help the users learn how to work out the correct way. 
 
+### c. 
+
 ## 2. Metrics
 
 ### a. Measuring the accuracy and precision of the model with a validation data set
@@ -35,6 +37,8 @@ For our first OKR, a measurement of success is measuring the accuracy and precis
 
 ### b. Measure the user's form over different time intervals
 For our second OKR, we will measure success by determining how close the user’s form is to the baseline/optimal form at different time intervals. For example, if a certain exercise requires the user to bend their arms at a 45-degree angle, we will check how much closer they get to that position over several different workout sessions. After 3-5 years we want 90% of our users to be closer to the correct form from where they started. Ideally, this success rate would be higher but there may be people who aren’t in good enough shape to make progress within a month. 
+
+### c. 
 
 ## 3. Ethical Impact(s)/Issue(s)
 
@@ -44,6 +48,8 @@ An ethical issue related to this OKR is that users might blindly follow what the
 ### b. Poor feedback
 An ethical issue related to our second OKR is that our form detection app can potentially give the user poor or blatantly wrong feedback. This is an ethical concern because our users could be encouraged to develop incorrect forms which can then lead to other poor workout habits. If they do this, the user may even end up injuring themselves due to an incorrect algorithm which would be the fault of our company.
 
+### c. 
+
 ## 4. Ethical Safeguards
 
 ### a. Caution the user and add human oversight
@@ -51,3 +57,5 @@ An ethical safeguard to this OKR would be to let the user know that the process 
 
 ### b. Use diverse training set and give user proper educational material
 A safeguard for the ethical concern relating to the second OKR is to use a very large and diverse training data set to cover as many bases and edge cases as possible. Another safeguard for this concern could be providing the user with other educational resources that we think can help them improve their form based on what the algorithm thinks is wrong with it. This would allow the user to cross-reference what our algorithm thinks they can improve with guides/videos that go more in-depth on what they can change.
+
+### c. 
