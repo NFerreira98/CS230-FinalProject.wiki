@@ -21,7 +21,8 @@ Another goal we have is to create a personalized environment that our users will
 
 ## 1. OKRs
 
-a. One OKR for our product is that we want to have an accuracy rate of 85% for our machine learning model. Our form detection app needs to be able to gauge the user’s current form accurately to determine how they can improve it to as close to perfect as possible. Within 3-5 years our model should be refined enough to reach this OKR to provide the user with an optimal experience.
+### a.
+One OKR for our product is that we want to have an accuracy rate of 85% for our machine learning model. Our form detection app needs to be able to gauge the user’s current form accurately to determine how they can improve it to as close to perfect as possible. Within 3-5 years our model should be refined enough to reach this OKR to provide the user with an optimal experience.
 
 ## 2. Metrics
 
@@ -30,9 +31,11 @@ For our first OKR, a measurement of success is measuring the accuracy and precis
 
 ## 3. Ethical Impact(s)/Issue(s)
 
-a. An ethical issue related to this OKR is that users might blindly follow what the algorithm tells them to do. The app is indeed designed to help the user improve their form and fitness routine in general, but it is ultimately up to them to make the fine adjustments and know their limits, especially since others aren’t directly involved in the process.
+### a.
+An ethical issue related to this OKR is that users might blindly follow what the algorithm tells them to do. The app is indeed designed to help the user improve their form and fitness routine in general, but it is ultimately up to them to make the fine adjustments and know their limits, especially since others aren’t directly involved in the process.
 
 
 ## 4. Ethical Safeguards
 
-a. An ethical safeguard to this OKR would be to let the user know that the process of improving their form, like any self-taught journey, is defined by the choices they make at the end of the day rather than the app. A better ethical safeguard to this would be to add some human oversight behind the scenes. As mentioned in goal 2, the product is made for the user to be able to exercise independently, without the involvement of another person. However, based on the learning environment that is deemed suitable for them, a human can view their form indirectly(such as submitting a form that a human views with a delayed response) so that their form can still be improved without having another person view them live.
+### a. 
+An ethical safeguard to this OKR would be to let the user know that the process of improving their form, like any self-taught journey, is defined by the choices they make at the end of the day rather than the app. A better ethical safeguard to this would be to add some human oversight behind the scenes. As mentioned in goal 2, the product is made for the user to be able to exercise independently, without the involvement of another person. However, based on the learning environment that is deemed suitable for them, a human can view their form indirectly(such as submitting a form that a human views with a delayed response) so that their form can still be improved without having another person view them live.
