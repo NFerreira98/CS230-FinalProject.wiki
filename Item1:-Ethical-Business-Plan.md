@@ -3,6 +3,8 @@
 
 # B. Long-Term Vision Statement
 
+At Tone Tech Labs, our vision is to revolutionize the health and fitness industry with cutting-edge technology that allows users to live healthier lives. 
+
 ## 1. Goals:
 One of our main goals is to allow an easy entryway for beginners to start their fitness journeys. In a world where everything everyone does is accessible online, sometimes people just want to maintain their privacy when exercising. Our product allows users to enhance their fitness levels without needing other people to support them. At our company, we want to ensure that everything the user needs to progress is contained within the product itself so that no 3rd party is needed in the process.
 
@@ -28,7 +30,8 @@ One OKR for our product is that we want to have an accuracy rate of 85% for our 
 ### b. Achieve a 90% success rate in user form improvement in 1 month
 Another OKR for our product is having a 90% success rate in user form being improved over the course of a month. This is an important milestone for our product as the entire premise is to help the users learn how to work out the correct way. 
 
-### c. 
+### c. Incorporate our program in 10,000 gyms within 5 years
+One more OKR we have is to implement our personal trainer tool in 10,000 various gyms’ apps within the next 5 years. 
 
 ## 2. Metrics
 
@@ -38,7 +41,8 @@ For our first OKR, a measurement of success is measuring the accuracy and precis
 ### b. Measure the user's form over different time intervals
 For our second OKR, we will measure success by determining how close the user’s form is to the baseline/optimal form at different time intervals. For example, if a certain exercise requires the user to bend their arms at a 45-degree angle, we will check how much closer they get to that position over several different workout sessions. After 3-5 years we want 90% of our users to be closer to the correct form from where they started. Ideally, this success rate would be higher but there may be people who aren’t in good enough shape to make progress within a month. 
 
-### c. 
+### c. Measure how many people are actively using the app on a per gym basis
+For our third OKR, we will measure our success by the amount of people in the gym being an active user of the program. For example, if we’re looking at a specific gym like City Sports, the gym may have an average of 3500 members going in and out of the gym daily. If ⅓ of those members are using the program then this meets our goal. Now the ratio of this scales with the amount of members through the gym. We can also measure the metrics through the sports teams in schools. For example, a football team in high school may have 50 people, if ⅓ of those players are using the program to correct their form, then it’s a success.
 
 ## 3. Ethical Impact(s)/Issue(s)
 
@@ -48,14 +52,16 @@ An ethical issue related to this OKR is that users might blindly follow what the
 ### b. Poor feedback
 An ethical issue related to our second OKR is that our form detection app can potentially give the user poor or blatantly wrong feedback. This is an ethical concern because our users could be encouraged to develop incorrect forms which can then lead to other poor workout habits. If they do this, the user may even end up injuring themselves due to an incorrect algorithm which would be the fault of our company.
 
-### c. 
+### c. Recording bystanders and data breaches
+An ethical issue related to our third OKR is that other people around the user might not be comfortable being in the camera’s view. When our app evaluates the user’s form, there will potentially be people in the background of the image/video. This would require the user to get the consent of those around them. Also, if we train using this data, it will have to be stored somewhere online. This can be a major ethical concern as a data breach could have the user’s data compromised but also unwilling participants in the evaluation process.
 
 ## 4. Ethical Safeguards
 
 ### a. Caution the user and add human oversight
 An ethical safeguard to this OKR would be to let the user know that the process of improving their form, like any self-taught journey, is defined by the choices they make at the end of the day rather than the app. A better ethical safeguard to this would be to add some human oversight behind the scenes. As mentioned in goal 2, the product is made for the user to be able to exercise independently, without the involvement of another person. However, based on the learning environment that is deemed suitable for them, a human can view their form indirectly(such as submitting a form that a human views with a delayed response) so that their form can still be improved without having another person view them live.
 
-### b. Use diverse training set and give user proper educational material
+### b. Use diverse training sets and give users proper educational material
 A safeguard for the ethical concern relating to the second OKR is to use a very large and diverse training data set to cover as many bases and edge cases as possible. Another safeguard for this concern could be providing the user with other educational resources that we think can help them improve their form based on what the algorithm thinks is wrong with it. This would allow the user to cross-reference what our algorithm thinks they can improve with guides/videos that go more in-depth on what they can change.
 
-### c. 
+### c. Implement data encryption techniques and limit what can be viewed by the app
+A safeguard for storing user’s data is that we can integrate encryption and decryption using AES (the advanced encryption standard) and store data locally on users’ phones. The program will only allow the camera to detect objects with a maximum range of 5 feet, thus limiting the potential amount of people being analyzed in the background. Furthermore, once the object is focused on a subject, everything else will be blurred. 
