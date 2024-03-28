@@ -25,8 +25,8 @@ a. One OKR for our product is that we want to have an accuracy rate of 85% for o
 
 ## 2. Metrics
 
-
-a. For our first OKR, a measurement of success is measuring the accuracy and precision of the model. We would need to initially gather some data that we know the true value of(what the user’s actual form is) and see how close our model gets to that value. To get this initial data, we need to have people manually annotate the correct form(since our product is targeted at beginners who want to exercise solo, we don’t want self-feedback or have them ask others to critique their form) or use an existing set of data that is already labeled.
+### a.
+For our first OKR, a measurement of success is measuring the accuracy and precision of the model. We would need to initially gather some data that we know the true value of(what the user’s actual form is) and see how close our model gets to that value. To get this initial data, we need to have people manually annotate the correct form(since our product is targeted at beginners who want to exercise solo, we don’t want self-feedback or have them ask others to critique their form) or use an existing set of data that is already labeled.
 
 ## 3. Ethical Impact(s)/Issue(s)
 
