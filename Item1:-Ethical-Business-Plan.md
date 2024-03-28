@@ -10,8 +10,10 @@ One of our main goals is to allow an easy entryway for beginners to start their 
 Another goal we have is to create a personalized environment that our users will thrive in. As mentioned in goal one, we want our product to allow the user to exercise without the needs others and a big reason for this is because many people don’t like the pressure that comes with having someone else criticize them. For example, if someone has social anxiety, having a personal trainer would be a problem for them as they might feel judgment coming from them. On the other hand, some people love the pressure and feel that they are more productive in that kind of atmosphere. With our product, we want to find the unique conditions that make each person as successful as possible.
 
 ## 2. Idea Origination:
+We’ve noticed that many people start exercising without background knowledge but all exercises should follow proper form otherwise they are risking a potential injury. One of our group members is a personal trainer so the idea stemmed from wanting to provide people with an app that allows them to check their form through motion detection. The idea is feasible enough that every gym can implement this program into their app and it would save many people from injuries. 
 
 ## 3. Purpose/Values/Mission:
+Our purpose is to minimize the amount of injuries from exercising. This can also dwell into other things like sports and it can be a viable tool for athletes. We realize that progression in weightlifting and sports requires long hours of work and dedication. The worst thing that can happen is for your progress to be backtracked all due to an improper execution of an exercise. We value time and continual improvement and this program will ensure that. Our mission is to be big enough so that gyms and coaches can use this program to promote a safer protocol for weight training.
 
 ## 4. Key Questions
 
