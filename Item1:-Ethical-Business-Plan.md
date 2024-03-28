@@ -1,6 +1,5 @@
-# A. Company Name: Tone Tech Labs
-
-
+# A. Company Name
+## Tone Tech Labs
 
 # B. Long-Term Vision Statement
 
