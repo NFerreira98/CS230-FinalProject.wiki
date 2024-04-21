@@ -29,26 +29,26 @@ Our purpose is to minimize the amount of injuries from exercising. This can also
 One OKR for our product is that we want to have an accuracy rate of 85% for our machine learning model. Our form detection app needs to be able to gauge the user’s current form accurately to determine how they can improve it to as close to perfect as possible. Within 3-5 years our model should be refined enough to reach this OKR to provide the user with an optimal experience.
 
 ### b. Achieve a 90% success rate in user form improvement in 1 month
-Another OKR for our product is having a 90% success rate in user form being improved over the course of a month. This is an important milestone for our product as the entire premise is to help the users learn how to work out the correct way. 
+Another OKR for our product is having a 90% success rate in user form being improved over a month. This is an important milestone for our product as the entire premise is to help the users learn how to work out the correct way. 
 
 ### c. Incorporate our program in 10,000 gyms within 5 years
-One more OKR we have is to implement our personal trainer tool in 10,000 various gyms’ apps within the next 5 years. 
+One more OKR we have is to implement our personal trainer tool in 10,000 various gyms apps within the next 5 years. 
 
 ## 2. Metrics
 
-### a. Measuring the accuracy and precision of the model with a validation data set
-For our first OKR, a measurement of success is measuring the accuracy and precision of the model. We would need to initially gather some data on workout form that we know the true value of(what the user’s actual form is) and see how close our model gets to that value. To get this initial data, we need to have people manually annotate the correct form(since our product is targeted at beginners who want to exercise solo, we don’t want self-feedback or have them ask others to critique their form) or use an existing set of data that is already labeled.
+### a. Measuring the accuracy with a validation data set
+For our first OKR, a measurement of success is measuring the accuracy and precision of the model. In machine learning, accuracy refers to the model's ability to determine overall correctness(predicting a person's form). We would need to initially gather some data on workout form that we know the true value of(what the user’s actual form is) and see how close our model gets to that value. To get this initial data, we need to have people manually annotate the correct form(since our product is targeted at beginners who want to exercise solo, we don’t want self-feedback or have them ask others to critique their form) or use an existing set of data that is already labeled.
 
 ### b. Measure the user's form over different time intervals
 For our second OKR, we will measure success by determining how close the user’s form is to the baseline/optimal form at different time intervals. For example, if a certain exercise requires the user to bend their arms at a 45-degree angle, we will check how much closer they get to that position over several different workout sessions. After 3-5 years we want 90% of our users to be closer to the correct form from where they started. Ideally, this success rate would be higher but there may be people who aren’t in good enough shape to make progress within a month. 
 
-### c. Measure how many people are actively using the app on a per gym basis
+### c. Measure how many people are actively using the app on a per-gym basis
 For our third OKR, we will measure our success by the amount of people in the gym being an active user of the program. For example, if we’re looking at a specific gym like City Sports, the gym may have an average of 3500 members going in and out of the gym daily. If ⅓ of those members are using the program then this meets our goal. Now the ratio of this scales with the amount of members through the gym. We can also measure the metrics through the sports teams in schools. For example, a football team in high school may have 50 people, if ⅓ of those players are using the program to correct their form, then it’s a success.
 
 ## 3. Ethical Impact(s)/Issue(s)
 
-### a. Users blindly following the algorithm
-An ethical issue related to this OKR is that users might blindly follow what the algorithm tells them to do. The app is indeed designed to help the user improve their form and fitness routine in general, but it is ultimately up to them to make the fine adjustments and know their limits, especially since others aren’t directly involved in the process.
+### a. Having biased data
+An ethical issue related to this OKR is that an inaccurate model might be trained because of the kinds of people willing to share their workout forms with us. For example, we could be more likely to get data from people who already have experience in weight training and are only looking to touch up their form so the model may be skewed more towards them. Additionally, people with poor form might be afraid of being judged so they might try to push themselves too hard when being analyzed which can make it more difficult to accurately assess them. 
 
 ### b. Poor feedback
 An ethical issue related to our second OKR is that our form detection app can potentially give the user poor or blatantly wrong feedback. This is an ethical concern because our users could be encouraged to develop incorrect forms which can then lead to other poor workout habits. If they do this, the user may even end up injuring themselves due to an incorrect algorithm which would be the fault of our company.
@@ -59,7 +59,7 @@ An ethical issue related to our third OKR is that other people around the user m
 ## 4. Ethical Safeguards
 
 ### a. Caution the user and add human oversight
-An ethical safeguard to this OKR would be to let the user know that the process of improving their form, like any self-taught journey, is defined by the choices they make at the end of the day rather than the app. A better ethical safeguard to this would be to add some human oversight behind the scenes. As mentioned in goal 2, the product is made for the user to be able to exercise independently, without the involvement of another person. However, based on the learning environment that is deemed suitable for them, a human can view their form indirectly(such as submitting a form that a human views with a delayed response) so that their form can still be improved without having another person view them live.
+An ethical safeguard to the first OKR would be to let the user know that the process of improving their form is our number one goal and that they should not be afraid of sharing their exercise form with us since we only want to help them improve. Another solution we can have is to target the app towards gyms that are more beginner-friendly so that we can get more diverse data than just people who already know what they're doing. One more solution is that we can make sure each person's data is anonymous to make them feel more comfortable knowing that they aren't be scrutinized.
 
 ### b. Use diverse training sets and give users proper educational material
 A safeguard for the ethical concern relating to the second OKR is to use a very large and diverse training data set to cover as many bases and edge cases as possible. Another safeguard for this concern could be providing the user with other educational resources that we think can help them improve their form based on what the algorithm thinks is wrong with it. This would allow the user to cross-reference what our algorithm thinks they can improve with guides/videos that go more in-depth on what they can change.
