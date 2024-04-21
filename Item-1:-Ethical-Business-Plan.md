@@ -18,8 +18,7 @@ We’ve noticed that many people start exercising without background knowledge b
 Our purpose is to minimize the amount of injuries from exercising. This can also dwell into other things like sports and it can be a viable tool for athletes. We realize that progression in weightlifting and sports requires long hours of work and dedication. The worst thing that can happen is for your progress to be backtracked all due to an improper execution of an exercise. We value time and continual improvement and this program will ensure that. Our mission is to be big enough so that gyms and coaches can use this program to promote a safer protocol for weight training.
 
 ## 4. Key Questions
-
-
+Because of our purpose and goal in mind, we want our users to find our product more convenient to use if they do not want to get coached by a human personal trainer. With that said, we want the users to be able to figure out the correct postures and weights they need for their physical health to progress on their own. Our first question would be, what strategies can we use to improve the AI’s ability to correct a user’s weightlifting form?  Our second question would be, how can the user personalize the personal trainer experience so that it is knowledgeable on the user’s preferences and fitness goals? Our third question would be, what are the limitations and the benefits of having an AI personal trainer compared to a human personal trainer? 
 
 # C. Strategy with Ethical Impacts AND Ethical Safeguards:
 
