@@ -1,7 +1,7 @@
 # A. Core Items
 
 ## User Privacy and Data Protection
-User Privacy and Data Protection We are committed to safeguarding your personal data to ensure privacy and security. In addition, transparently communicating how data are collected, stored, used, and more among the user data. Meaning, improving the security to avoid misuse of personal information. 
+We are committed to safeguarding your personal data to ensure privacy and security. In addition, transparently communicating how data are collected, stored, used, and more among the user data. Meaning, improving the security to avoid misuse of personal information. 
 
 ## Transparency and Accountability
 We value transparency and accountability to foster a trustable and reliable community among the people we work with. This includes openly discussing business practices, decision-making processes, or any ethical issues we might encounter. Taking accountability for our actions is also a big must to create an ego-free environment. 
