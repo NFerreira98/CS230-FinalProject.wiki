@@ -56,7 +56,7 @@ An ethical issue related to our third OKR is that other people around the user m
 
 ## 4. Ethical Safeguards
 
-### a. Caution the user and add human oversight
+### a. Reassure user and anonymize data
 An ethical safeguard to the first OKR would be to let the user know that the process of improving their form is our number one goal and that they should not be afraid of sharing their exercise form with us since we only want to help them improve. Another solution we can have is to target the app towards gyms that are more beginner-friendly so that we can get more diverse data than just people who already know what they're doing. One more solution is that we can make sure each person's data is anonymous to make them feel more comfortable knowing that they aren't be scrutinized.
 
 ### b. Use diverse training sets and give users proper educational material
