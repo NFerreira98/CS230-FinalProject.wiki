@@ -1,5 +1,20 @@
 # A. Core Items
 
+## 
+User Privacy and Data Protection: We are committed to safeguarding your personal data to ensure privacy and security. In addition, transparently communicating how data are collected, stored, used, and more among the user data. Meaning, improving the security to avoid misuse of personal information. 
+
+## 
+Transparency and Accountability: We value transparency and accountability to foster a trustable and reliable community among the people we work with. This includes openly discussing business practices, decision-making processes, or any ethical issues we might encounter. Taking accountability for our actions is also a big must to create an ego-free environment. 
+
+## 
+Ethical use of Technology: Our technology must meet the general ethical principle that respects human rights. To achieve this, we will constantly address and assess any issue or impact our product and service have on people and the environment. We promote diversity and inclusion so we must foster an environment that is discrimination-free to maintain the fundamentals of human rights. 
+
+## 
+Engaging in Social Impact: We aim to actively engage in communities and hope that we are positively affecting them. To achieve this, we’ll be engaging with our local communities/organizations and taking part in charitable activities. Of course, in addition to all of this, we will be open to criticism and listen to any feedback from community members to gain their perspective that may pave the way for making our decisions for our company. 
+
+## 
+Employee Diversity: There is absolutely no tolerance for any kind of discrimination. Eliminate all potential biases to create an inclusive environment so everyone can have equal opportunities for advancement in their career. We also seek differences and perspectives 
+
 
 
 
